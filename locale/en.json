@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Delete archived sessions",
+    "description": "Adds a Delete session action to an archived conversation's menu that permanently removes its stored history."
+  },
+  "menu": {
+    "delete": "Delete session"
+  }
+}
